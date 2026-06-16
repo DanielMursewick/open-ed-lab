@@ -1,0 +1,20 @@
+{
+  "source": "NASA Near-Earth Object Web Service (NeoWs)",
+  "endpoint": "https://api.nasa.gov/neo/rest/v1/feed?api_key=DEMO_KEY",
+  "retrieved": "2026-06-15",
+  "date_range_covered": "2026-06-15 to 2026-06-22",
+  "element_count": 37,
+  "note": "Sample of 10 of the 37 near-earth objects in the feed window. Diameter is an ESTIMATE range (max shown, meters). miss_distance in kilometers; relative_velocity in km/h. 'potentially_hazardous' is a CLASSIFICATION (size + orbit-proximity threshold), NOT a prediction of impact. Extracted via WebFetch; authoritative source is api.nasa.gov.",
+  "asteroids": [
+    {"name": "(2006 MB14)",        "diameter_max_m": 49.44,   "miss_distance_km": 28737293, "velocity_kmh": 36651.76, "potentially_hazardous": false},
+    {"name": "(2015 LM24)",        "diameter_max_m": 118.59,  "miss_distance_km": 6951974,  "velocity_kmh": 49508.61, "potentially_hazardous": false},
+    {"name": "(2016 LC9)",         "diameter_max_m": 23.66,   "miss_distance_km": 9447842,  "velocity_kmh": 12332.86, "potentially_hazardous": false},
+    {"name": "(2017 FL91)",        "diameter_max_m": 359.78,  "miss_distance_km": 73685455, "velocity_kmh": 10632.93, "potentially_hazardous": false},
+    {"name": "(2017 WO16)",        "diameter_max_m": 58.35,   "miss_distance_km": 21658553, "velocity_kmh": 22657.94, "potentially_hazardous": false},
+    {"name": "(2019 LX1)",         "diameter_max_m": 74.82,   "miss_distance_km": 69771592, "velocity_kmh": 55855.76, "potentially_hazardous": false},
+    {"name": "(2019 VB3)",         "diameter_max_m": 12.42,   "miss_distance_km": 65153083, "velocity_kmh": 23659.28, "potentially_hazardous": false},
+    {"name": "470310 (2007 LB15)", "diameter_max_m": 711.28,  "miss_distance_km": 31218106, "velocity_kmh": 77279.07, "potentially_hazardous": true},
+    {"name": "(2008 JL24)",        "diameter_max_m": 7.15,    "miss_distance_km": 13918263, "velocity_kmh": 7163.99,  "potentially_hazardous": false},
+    {"name": "(2015 GF27)",        "diameter_max_m": 1207.93, "miss_distance_km": 45191105, "velocity_kmh": 18966.10, "potentially_hazardous": false}
+  ]
+}

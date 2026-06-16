@@ -1,0 +1,22 @@
+# Open Ed Lab — Jekyll config (GitHub Pages)
+title: Open Ed Lab
+description: >-
+  Standards-aligned lessons built from public datasets.
+  A living portfolio by Daniel Mursewick.
+theme: jekyll-theme-cayman
+
+# Author / resume
+author:
+  name: Daniel Mursewick
+  tagline: Educator & Technology Professional — IT / EdTech / Instructional Technology
+
+# Build settings
+markdown: kramdown
+permalink: pretty
+show_downloads: false
+
+exclude:
+  - Gemfile
+  - Gemfile.lock
+  - README.md
+  - vendor

@@ -1,0 +1,16 @@
+{
+  "source": "openFDA — FDA Adverse Event Reporting System (FAERS)",
+  "endpoint": "https://api.fda.gov/drug/event.json?count=patient.reaction.reactionmeddrapt.exact&limit=8",
+  "retrieved": "2026-06-15",
+  "note": "Top-8 reported reaction terms across ALL drugs, cumulative. Voluntary, unverified reports — a count is not a rate and does not establish causation. Numbers drift as new reports arrive; always keep the retrieval date.",
+  "results": [
+    {"term": "Drug ineffective", "count": 1279723},
+    {"term": "Death",            "count": 837458},
+    {"term": "Off label use",    "count": 835573},
+    {"term": "Nausea",           "count": 763811},
+    {"term": "Fatigue",          "count": 753186},
+    {"term": "Diarrhoea",        "count": 621405},
+    {"term": "Headache",         "count": 607905},
+    {"term": "Pain",             "count": 599259}
+  ]
+}

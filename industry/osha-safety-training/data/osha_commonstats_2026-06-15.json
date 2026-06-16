@@ -1,0 +1,25 @@
+{
+  "source": "OSHA — Commonly Used Statistics",
+  "url": "https://www.osha.gov/data/commonstats",
+  "retrieved": "2026-06-15",
+  "note": "OSHA lists the Top 10 most-cited standards by RANK ONLY (no per-standard citation counts on this page). Fatality figures originate from the BLS Census of Fatal Occupational Injuries. No API key required for this public page. Extracted via WebFetch; authoritative source is osha.gov.",
+  "fatalities": {
+    "year": 2023,
+    "fatal_work_injuries": 5283,
+    "rate_per_100k_fte": 3.5,
+    "deaths_per_day_2023": 15,
+    "deaths_per_day_1970": 38
+  },
+  "top10_cited_standards_fy2024": [
+    {"rank": 1,  "standard": "Fall Protection, general requirements", "cfr": "29 CFR 1926.501"},
+    {"rank": 2,  "standard": "Hazard Communication", "cfr": "29 CFR 1910.1200"},
+    {"rank": 3,  "standard": "Control of Hazardous Energy (lockout/tagout)", "cfr": "29 CFR 1910.147"},
+    {"rank": 4,  "standard": "Ladders, construction", "cfr": "29 CFR 1926.1053"},
+    {"rank": 5,  "standard": "Respiratory Protection", "cfr": "29 CFR 1910.134"},
+    {"rank": 6,  "standard": "Powered Industrial Trucks", "cfr": "29 CFR 1910.178"},
+    {"rank": 7,  "standard": "Fall Protection Training, construction", "cfr": "29 CFR 1926.503"},
+    {"rank": 8,  "standard": "Scaffolding, construction", "cfr": "29 CFR 1926.451"},
+    {"rank": 9,  "standard": "Eye and Face Protection, construction", "cfr": "29 CFR 1926.102"},
+    {"rank": 10, "standard": "Machine Guarding, general industry", "cfr": "29 CFR 1910.212"}
+  ]
+}

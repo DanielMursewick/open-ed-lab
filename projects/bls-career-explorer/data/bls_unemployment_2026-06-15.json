@@ -1,0 +1,53 @@
+{
+  "source": "U.S. Bureau of Labor Statistics \u2014 LNS14000000 (Unemployment Rate, 16+, seasonally adjusted)",
+  "endpoint": "https://api.bls.gov/publicAPI/v2/timeseries/data/ (registrationkey required for volume)",
+  "retrieved": "2026-06-15",
+  "measure": "Annual average unemployment rate (%)",
+  "note": "Annual values are the mean of the 12 monthly observations (the API returned monthly rows, no M13). BLS public API serves time series; per-occupation projections (OOH) are a separate downloadable program, not this API.",
+  "series": [
+    {
+      "year": 2014,
+      "value": 6.2
+    },
+    {
+      "year": 2015,
+      "value": 5.3
+    },
+    {
+      "year": 2016,
+      "value": 4.9
+    },
+    {
+      "year": 2017,
+      "value": 4.4
+    },
+    {
+      "year": 2018,
+      "value": 3.9
+    },
+    {
+      "year": 2019,
+      "value": 3.7
+    },
+    {
+      "year": 2020,
+      "value": 8.1
+    },
+    {
+      "year": 2021,
+      "value": 5.4
+    },
+    {
+      "year": 2022,
+      "value": 3.6
+    },
+    {
+      "year": 2023,
+      "value": 3.6
+    },
+    {
+      "year": 2024,
+      "value": 4.0
+    }
+  ]
+}

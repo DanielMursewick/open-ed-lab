@@ -1,0 +1,21 @@
+{
+  "source": "CDC NCHS — National Vital Statistics System, Leading Causes of Death (United States)",
+  "dataset_id": "bi63-dtpu",
+  "url": "https://data.cdc.gov/resource/bi63-dtpu.json?state=United%20States&year=2017",
+  "retrieved": "2026-06-15",
+  "year": 2017,
+  "note": "Deaths by leading cause, United States, 2017. 'All causes' is the grand total. The dataset also carries 'aadr' (age-adjusted death rate per 100,000) — a RATE, distinct from 'deaths' which is a COUNT. Extracted via WebFetch; authoritative source is data.cdc.gov. NOTE: includes suicide — handle sensitively in class.",
+  "all_causes_total": 2813503,
+  "causes": [
+    {"cause": "Heart disease", "deaths": 647457},
+    {"cause": "Cancer", "deaths": 599108},
+    {"cause": "Unintentional injuries", "deaths": 169936},
+    {"cause": "Chronic lower respiratory diseases (CLRD)", "deaths": 160201},
+    {"cause": "Stroke", "deaths": 146383},
+    {"cause": "Alzheimer's disease", "deaths": 121404},
+    {"cause": "Diabetes", "deaths": 83564},
+    {"cause": "Influenza and pneumonia", "deaths": 55672},
+    {"cause": "Kidney disease", "deaths": 50633},
+    {"cause": "Suicide", "deaths": 47173}
+  ]
+}

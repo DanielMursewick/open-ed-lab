@@ -1,0 +1,37 @@
+---
+# Custom overrides on top of the Cayman theme.
+---
+
+@import "{{ site.theme }}";
+
+/* Tables: full-width, readable */
+.main-content table {
+  display: table;
+  width: 100%;
+  margin: 1.2em 0;
+}
+.main-content table th {
+  background: #2d5a8c;
+  color: #fff;
+}
+.main-content table tr:nth-child(even) {
+  background: #f4f7fb;
+}
+
+/* Charts sit on a clean white card */
+.main-content canvas {
+  background: #fff;
+  border: 1px solid #e3e8ef;
+  border-radius: 6px;
+  padding: 8px;
+}
+
+/* Callout blockquotes (used for the pharmacy differentiator, etc.) */
+.main-content blockquote {
+  border-left: 4px solid #2d5a8c;
+  background: #f4f7fb;
+  color: #2a2f36;
+}
+
+/* Tighten the big project links */
+.main-content h2 { margin-top: 1.4em; }

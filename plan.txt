@@ -1,0 +1,70 @@
+==============================================================================
+PLAN / TO-DO — Open Ed Lab
+Living task list. Maintained per CLAUDE.md. [ ] = to do, [~] = in progress,
+[x] = done. Update as work progresses.
+Last updated: 2026-06-15
+==============================================================================
+
+GOAL: GitHub Pages portfolio / living resume, supporting the IT / EdTech /
+instructional-design job pivot. REAL DATA ONLY for data lessons (see CLAUDE.md).
+
+CURRENT STATE (2026-06-15): 4 tracks live locally, not yet published.
+  - Projects (data lessons): 7, all on REAL cached data (Census, BLS, openFDA, CDC,
+    NASA, USGS, World Bank)
+  - Industry (corporate L&D modules): 3 on real data (openFDA, O*NET, OSHA)
+  - Creative (software-skills lessons): 3 (Illustrator; Photo-to-Film unit = 2 lessons;
+    Photoshop)
+  - Plus the landing page (living resume). 9 cached datasets; ~12 downloadable PDFs.
+  NEXT EXTERNAL STEP: user publishes via GitHub Desktop + adds LinkedIn to resume.
+
+--- DONE ---
+[x] Choose stack (Jekyll + Markdown, Cayman theme) and scaffold site
+[x] Build landing page (living resume) + project gallery
+[x] Build 3 flagship lessons (Census/ACS, openFDA/CDC, BLS)
+[x] Add live Chart.js visualizations to all 3 lessons
+[x] Generate 3 student worksheets + answer keys (fpdf2)
+[x] Add per-project build-notes.md (real queries + Python)
+[x] Add custom style.scss + profile-README.md template
+[x] git init locally; write README with publish steps
+[x] Add strict data-integrity / anti-hallucination rules to CLAUDE.md
+[x] Pull REAL openFDA data; replace sample chart + worksheet + build-notes
+[x] Add Industry / Corporate L&D track + adverse-event-reporting design doc
+[x] Add log.txt + plan.txt + maintenance rule (this convention)
+[x] Phase A: job-aid.pdf + storyboard.pdf for openFDA industry module
+[x] NEW real-data project: projects/earthquakes/ (USGS, fetched + CACHED to data/)
+[x] Cache the openFDA pull to data/ + reference from build-notes
+[x] Earthquakes worksheet (4th) + add project to gallery & landing
+[x] NEW real-data project: projects/digital-divide/ (World Bank, fetched + CACHED, 5th worksheet)
+[x] Phase B: O*NET help-desk onboarding industry module (real 15-1232.00 tasks, cached)
+[x] NEW real-data lesson: projects/causes-of-death/ (CDC NCHS 2017, fetched + CACHED)
+[x] NEW real-data lesson: projects/near-earth-asteroids/ (NASA NeoWs, fetched + CACHED)
+[x] 7 lessons + 7 worksheets total; gallery + landing updated
+
+--- BLOCKED / WAITING ON USER ---
+[ ] Publish to GitHub: user must Add local repo in GitHub Desktop -> Commit ->
+    Publish -> enable Pages (Settings > Pages > main / root). (CLI blocked: no WSL interop.)
+[x] Census API key activated -> population-pyramid now REAL (South Carolina, cached)
+[x] BLS API key activated -> real unemployment series (LNS14000000) cached & charted
+[ ] Replace placeholder resume.pdf with the finalized IT/EdTech resume
+
+--- TO DO (Industry track build-out: robust plan) ---
+[x] Phase A: generate job-aid.pdf + storyboard.pdf for the openFDA module (fpdf2)
+[x] Phase B: O*NET competency-based onboarding module (real task/skill data) -> help-desk-onboarding
+[x] Phase C: OSHA workplace-safety toolbox-talk program (real Top-10 cited standards + fatality data, cached) + printable PDF
+[x] NEW Creative track: Illustrator vector-portrait lesson (Layers/Pen/Eyedropper) + student handout PDF
+[x] Creative: Photo-to-Film unit - Part 1 photography composition (10 real rules) + Part 2 door-scene film (storyboard->Premiere->critique) + storyboard-template PDF
+[x] Creative: Photoshop compositing lesson (in-the-hand + recast projects) + digital-citizenship note + student handout PDF
+[ ] Phase D: one "ADDIE methodology" page linked from every artifact
+[ ] Phase E (optional): build one real module in Articulate Rise; embed/screenshot
+
+--- ALL 7 LESSONS NOW ON REAL CACHED DATA ---
+[x] Census pyramid: real ACS B01001 (South Carolina), cached to data/
+[x] BLS: real unemployment series (LNS14000000), cached to data/
+[x] Retired all "Illustrative sample" data (grep = NONE)
+[ ] Verify all standards-alignment codes or keep "verify locally" labels
+
+--- BACKLOG / OPTIONAL ---
+[ ] GitHub profile README (repo named after username); pin open-ed-lab
+[ ] Custom domain
+[ ] New project ~monthly to keep the portfolio "living"
+[ ] Grow into Quarto for notebook-based data projects

@@ -1,0 +1,25 @@
+{
+  "source": "USGS Earthquake Hazards Program",
+  "feed": "Significant earthquakes, past month",
+  "url": "https://earthquake.usgs.gov/earthquakes/feed/v1.0/summary/significant_month.geojson",
+  "retrieved": "2026-06-15",
+  "extraction_note": "Top 15 features by magnitude, read from the live GeoJSON via WebFetch's summarizer. The authoritative, always-current source is the URL above; this is a dated snapshot. 'time' is Unix epoch MILLISECONDS. Two Hawaii rows are near-duplicate readings of the same event; one row ('Sonic Boom') has a null magnitude and is not an earthquake.",
+  "metadata_count": 15,
+  "features": [
+    {"mag": 7.8,  "place": "26 km SW of Kablalan, Philippines",     "time": 1780875461803},
+    {"mag": 6.9,  "place": "26 km ENE of Calama, Chile",            "time": 1779745940045},
+    {"mag": 6.6,  "place": "southern East Pacific Rise",            "time": 1779298981865},
+    {"mag": 6.5,  "place": "20 km WSW of Balangonan, Philippines",  "time": 1780880111958},
+    {"mag": 6.2,  "place": "23 km WSW of San Lucido, Italy",        "time": 1780351956092},
+    {"mag": 6.1,  "place": "102 km WNW of Mantua, Cuba",            "time": 1780941627508},
+    {"mag": 6.0,  "place": "13 km S of Honaunau-Napoopoo, Hawaii",  "time": 1779522361480},
+    {"mag": 6.0,  "place": "33 km NW of Valparaiso, Chile",         "time": 1780263257983},
+    {"mag": 5.96, "place": "13 km S of Honaunau-Napoopoo, Hawaii",  "time": 1779522361480},
+    {"mag": 5.1,  "place": "23 km NW of Liuzhou, China",            "time": 1779111866116},
+    {"mag": 4.71, "place": "23 km E of Papa'ikou, Hawaii",          "time": 1781080660490},
+    {"mag": 4.57, "place": "6 km WNW of Kahaluu-Keauhou, Hawaii",   "time": 1780459133210},
+    {"mag": 3.75, "place": "11 km NW of Summerlin South, Nevada",   "time": 1780606078995},
+    {"mag": 2.4,  "place": "8 km NE of Bel Air North, Maryland",    "time": 1781535744147},
+    {"mag": null, "place": "Sonic Boom - Eastern Massachusetts",    "time": 1780164300000}
+  ]
+}

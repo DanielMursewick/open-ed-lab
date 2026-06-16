@@ -1,0 +1,74 @@
+{
+  "source": "U.S. Census Bureau \u2014 ACS 5-Year Estimates, Table B01001 (Sex by Age)",
+  "url_template": "https://api.census.gov/data/2022/acs/acs5?get=group(B01001)&for=state:45&key=YOUR_KEY",
+  "geography": "South Carolina",
+  "vintage": "ACS 2022 5-year",
+  "retrieved": "2026-06-15",
+  "total_population": 5142750,
+  "note": "Counts aggregated into 10-year age buckets by sex. Pyramid charts males as negative %.",
+  "buckets": [
+    {
+      "age": "0-9",
+      "male": 298914,
+      "female": 288623,
+      "male_pct": 5.81,
+      "female_pct": 5.61
+    },
+    {
+      "age": "10-19",
+      "male": 342361,
+      "female": 322694,
+      "male_pct": 6.66,
+      "female_pct": 6.27
+    },
+    {
+      "age": "20-29",
+      "male": 338978,
+      "female": 329874,
+      "male_pct": 6.59,
+      "female_pct": 6.41
+    },
+    {
+      "age": "30-39",
+      "male": 318784,
+      "female": 333745,
+      "male_pct": 6.2,
+      "female_pct": 6.49
+    },
+    {
+      "age": "40-49",
+      "male": 306653,
+      "female": 314434,
+      "male_pct": 5.96,
+      "female_pct": 6.11
+    },
+    {
+      "age": "50-59",
+      "male": 320914,
+      "female": 340524,
+      "male_pct": 6.24,
+      "female_pct": 6.62
+    },
+    {
+      "age": "60-69",
+      "male": 307598,
+      "female": 351423,
+      "male_pct": 5.98,
+      "female_pct": 6.83
+    },
+    {
+      "age": "70-79",
+      "male": 198010,
+      "female": 235212,
+      "male_pct": 3.85,
+      "female_pct": 4.57
+    },
+    {
+      "age": "80+",
+      "male": 77807,
+      "female": 116202,
+      "male_pct": 1.51,
+      "female_pct": 2.26
+    }
+  ]
+}

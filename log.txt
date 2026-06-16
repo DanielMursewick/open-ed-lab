@@ -1,0 +1,156 @@
+==============================================================================
+PROJECT LOG — Open Ed Lab (dataset-driven living-resume portfolio)
+Maintained per CLAUDE.md. Append-only; newest entries at the bottom.
+Format: [YYYY-MM-DD HH:MM] entry
+==============================================================================
+
+[2026-06-15] PROJECT START
+- Goal: a GitHub Pages (Jekyll) portfolio that doubles as Daniel's living resume,
+  turning public datasets into classroom-ready lessons. Supports the IT/EdTech pivot.
+- Decisions: stack = Jekyll + Markdown (Cayman theme). Flagship datasets = Census/ACS,
+  openFDA/CDC, and BLS (user chose "all of these").
+- Lives at C:\Users\PanchoSanza\projects\GitHub\open-ed-lab (one repo per subfolder,
+  per the GitHub workspace CLAUDE.md).
+
+[2026-06-15] SCAFFOLD
+- Built site: _config.yml, landing index.md (living resume), projects gallery, and 3
+  flagship lesson pages (census-population, openfda-health-literacy, bls-career-explorer).
+- Added README.md, Gemfile, .gitignore, assets/. Ran `git init` LOCALLY (no commit).
+- Logged idea in workspace IDEAS.md; fixed stale C:\Projects paths in workspace CLAUDE.md.
+
+[2026-06-15] HYPERPRODUCTIVE BUILD-OUT
+- Added live Chart.js visualizations to all 3 lessons (population pyramid, reactions bar,
+  growth-vs-pay scatter).
+- Generated 3 student worksheets + answer keys (make_worksheets.py via resume venv fpdf2).
+- Added per-project build-notes.md (real API queries + Python), custom style.scss,
+  and a profile-README.md template (in the workspace root).
+- Copied current (un-revised) resume in as placeholder resume.pdf.
+- NOTE at this stage: all chart numbers were ILLUSTRATIVE SAMPLE DATA, clearly labeled.
+
+[2026-06-15] DATA-INTEGRITY RULES ADDED
+- User flagged hallucination risk. Confirmed honestly: NO datasets had been downloaded;
+  chart numbers were invented placeholders (labeled).
+- Wrote strict Data Integrity & Anti-Hallucination rules into this CLAUDE.md and the
+  workspace CLAUDE.md (real data only; say "I don't know"; label placeholders; cite +
+  date sources; verify before asserting; no fabricated specifics; state tool limits).
+- Saved the same as a persistent feedback memory.
+
+[2026-06-15] REAL openFDA DATA + INDUSTRY TRACK
+- Pulled REAL openFDA data via WebFetch (top adverse-event terms, all drugs):
+  #1 "Drug ineffective" 1,279,723 ... retrieved 2026-06-15. Replaced the sample chart,
+  updated build-notes (result table), and fixed the worksheet answer key to match.
+- Added a new Industry / Corporate L&D track with one full example:
+  industry/adverse-event-reporting/ — a microlearning DESIGN DOCUMENT (business case,
+  Mager/Bloom objectives, storyboard, branching knowledge check, Kirkpatrick eval) built
+  on the real openFDA data + pharmacy SME angle. Linked from the landing page.
+
+[2026-06-15] PROJECT META FILES
+- User asked to use the same log/plan/meta approach here as in the resume project.
+- Created log.txt (this file) and plan.txt; added maintenance rule to CLAUDE.md.
+
+[2026-06-15] INDUSTRY PHASE A
+- make_industry_pdfs.py: generated job-aid.pdf (one-page counter quick-reference) and
+  storyboard.pdf for the adverse-event-reporting module, using the real openFDA figure.
+  Linked both from the module page (no longer "planned").
+- Repo still LOCAL only (git init); not published to GitHub. GitHub Desktop publish is
+  the user's step (no WSL interop; cannot drive their account).
+
+[2026-06-15] NEW REAL-DATA PROJECT + CACHING
+- Honesty check: before now, only openFDA had been fetched (used inline, not cached);
+  Census/BLS remained labeled sample (need free API keys).
+- Fetched REAL USGS data (significant earthquakes, past month, no key) via WebFetch:
+  15 records incl. a 7.8 Philippines, a null-magnitude "Sonic Boom" (not a quake), and
+  a duplicate Hawaii reading. Perfect data-cleaning teaching material.
+- New project projects/earthquakes/: lesson + real Chart.js bar + build-notes (with
+  Python pull + epoch-ms conversion) + 4th worksheet. CACHED the exact data to
+  data/significant_month_2026-06-15.json (rule #9 satisfied).
+- Also CACHED the openFDA pull to projects/openfda-health-literacy/data/
+  top_reactions_2026-06-15.json and referenced it from build-notes.
+- Added earthquakes to gallery + landing table.
+- Original resume backup: md5-verified identical copy saved to
+  projects/resume/originals/ (original never modified).
+
+[2026-06-15] TWO MORE REAL-DATA DELIVERABLES
+- Fetched + CACHED real World Bank data (internet use %, USA vs World, 2010-2022, no key)
+  -> new project projects/digital-divide/ (lesson, 2-line Chart.js, build-notes,
+  cached JSON, 5th worksheet). Shows the divide closing; flags a real 2012>2013 quirk.
+- Fetched + CACHED real O*NET task data for Computer User Support Specialists
+  (15-1232.00) -> Phase B industry module industry/help-desk-onboarding/: a
+  competency-based 30-60-90 onboarding program derived from the 12 real tasks +
+  real technology-skill list. Linked from the Industry track.
+- Updated gallery + landing + industry index. REAL datasets actually downloaded &
+  cached so far: openFDA, USGS, World Bank, O*NET. Still sample (need keys): Census, BLS.
+- Resume finalization still blocked on the 4 [CONFIRM] answers (not fabricating them).
+
+[2026-06-15] TWO MORE REAL-DATA LESSONS (CDC + NASA)
+- Fetched + CACHED real CDC NCHS leading-causes-of-death data (2017, dataset bi63-dtpu,
+  no key) -> projects/causes-of-death/ (lesson, Chart.js bar, build-notes, cached JSON,
+  worksheet). Includes a sensitive-topic teacher note (suicide; 988 resource) + count-vs-
+  rate teaching.
+- Fetched + CACHED real NASA NeoWs data (37 NEOs, week of 2026-06-15, DEMO_KEY) ->
+  projects/near-earth-asteroids/ (lesson, Chart.js bar in lunar distances, build-notes,
+  cached JSON, worksheet). Teaches scale + what 'potentially hazardous' really means.
+- Now 7 lessons + 7 worksheets; added both to gallery + landing.
+- REAL datasets downloaded & cached: openFDA, USGS, World Bank, O*NET, CDC, NASA.
+  Still sample (need free keys): Census, BLS.
+
+[2026-06-15] CENSUS + BLS NOW REAL (all sample data retired)
+- User activated their free Census + BLS API keys. Keys used ONLY at runtime via env
+  vars (fetch_real_data.py); never written to any file/cache (committed notes use
+  YOUR_KEY). Fetched with Python requests (deterministic, not the WebFetch summarizer).
+- Census: ACS 2022 5-yr B01001, South Carolina (total pop 5,142,750) -> real population
+  pyramid; cached to census-population/data/. Updated lesson chart, table, build-notes,
+  worksheet answer key.
+- BLS: API serves time series (not per-occupation projections), so used real
+  unemployment rate LNS14000000, annual averages 2014-2024 (note 2020 COVID spike 8.1).
+  Computed annual means from monthly rows (no M13 returned). Replaced the illustrative
+  career scatter with a real unemployment line chart; kept career research on live OOH;
+  updated build-notes + worksheet.
+- RESULT: all 7 lessons now use real cached data; grep for "Illustrative sample" = NONE.
+  Real datasets cached: openFDA, USGS, World Bank, O*NET, CDC, NASA, Census, BLS (8).
+
+[2026-06-15] PHASE C: OSHA SAFETY MODULE
+- OSHA API question answered: the DOL/OSHA REST API (apis.dol.gov) needs a free key,
+  but OSHA's bulk CSVs and stats pages are key-free. Used the no-key route.
+- Fetched + CACHED real OSHA Commonly Used Statistics: 5,283 fatal work injuries in 2023
+  (~15/day) and the FY2024 Top 10 Most-Cited Standards (Fall Protection #1; ranks only,
+  no per-standard counts).
+- Built industry/osha-safety-training/: a "Top 10" toolbox-talk program design doc +
+  cached JSON + a printable Fall-Protection toolbox-talk PDF (make_osha_toolbox.py).
+- Industry track now has 3 real-data modules: openFDA (compliance), O*NET (onboarding),
+  OSHA (safety). 9th real dataset cached: OSHA.
+
+[2026-06-15] CREATIVE TRACK: ILLUSTRATOR LESSON
+- User requested a real classroom lesson: teaching the Adobe Illustrator interface + 3
+  tools (Layers, Pen, Eyedropper) via a low-poly "vector portrait" project (lock photo on
+  L1, draw hundreds of Pen shapes on L2, fill each via Eyedropper sampling the photo).
+- This is a TECHNIQUE lesson (no dataset), so created a new "Creative & Software Skills"
+  track (creative/) rather than mislabel it as data-driven. Honest framing.
+- Built creative/illustrator-vector-portrait/: full lesson plan (interface, 3 tool reviews,
+  8-step workflow, live demo script, rubric, teaching tips) + a printable student
+  quick-reference PDF (make_illustrator_handout.py). Linked from landing.
+
+[2026-06-15] CREATIVE TRACK: PHOTO-TO-FILM UNIT
+- User's real two-part unit: (1) photography composition - shoot one original phone photo
+  per composition rule; (2) video door-scene filmed in groups, edited in Premiere Pro.
+- Fetched the real 10 composition rules from photographymad.com (cited + dated); listed
+  rule names with brief gist (not verbatim copy).
+- Built creative/photography-composition/ (Part 1) and creative/door-scene-film/ (Part 2,
+  AFI door-scene adaptation: storyboard -> film roles director/actor/editor -> Premiere
+  edit -> in-person critique over 2-3 days). Captured the hand-written arrow-feedback
+  convention (actor arrows inside frame; camera arrows on border; crossing-edge = entrance/
+  exit) and generated a printable 8-frame storyboard-template PDF with that legend.
+- Added the unit to the Creative track landing + main landing.
+
+[2026-06-15] CREATIVE TRACK: PHOTOSHOP COMPOSITING
+- User's real Photoshop lessons: intro via Adobe's 5 embedded web tutorials (2 sessions),
+  then Project 1 "in the hand" (lasso a hand section to a new layer; object layer placed
+  BETWEEN so it looks held) and Project 2 "recast" (swap a poster/TV-still face: Ctrl+T
+  transform, Image>Adjustments to match grading/lighting, copy hair/hats/sunglasses to a
+  new top layer to blend).
+- Adobe learn page (adobe.com/.../photo-editor) timed out twice in WebFetch; did NOT
+  fabricate the 5 video titles - linked the page as source and said so on the lesson.
+- Built creative/photoshop-compositing/ (both projects, rubric, teaching tips) + a built-in
+  digital-citizenship note (consent/likeness/media-literacy/copyright) + a printable
+  student quick-reference PDF (make_photoshop_handout.py). Linked from Creative + main landing.
+- Creative track now covers the 3 Adobe tools from his resume: Illustrator, Premiere, Photoshop.
